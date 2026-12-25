@@ -1,5 +1,10 @@
 # Ciber Monkey
 
+![License](https://img.shields.io/badge/license-MIT-green)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Platform](https://img.shields.io/badge/Linux%20%7C%20Windows-supported-informational)
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+
 Ciber Monkey es una toolbox de ciberseguridad en Python pensada para tener, en un solo menu, utilidades de apoyo para laboratorio, auditoria y testing autorizado. Combina scripts propios con integraciones sencillas de herramientas conocidas como `nmap`, `sqlmap`, `gobuster` o `ffuf`, con una interfaz unificada y facil de lanzar tanto en Linux como en Windows.
 
 ![Menu principal](img/portada.png)
@@ -166,3 +171,9 @@ No lo uses contra sistemas o terceros sin autorizacion.
 ## Autor
 
 - GitHub: [@Mayky23](https://github.com/Mayky23)
+
+---
+
+## Licencia
+
+Distribuido bajo licencia [MIT](LICENSE). © 2026 Miguel Ángel Roldán de Haro ([Mayky23](https://github.com/Mayky23)).
